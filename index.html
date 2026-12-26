@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A free bilingual Kerala PSC practice quiz for learners.">
+  <title>Kerala PSC SmartPrep</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="mark">S</span><div><strong>SmartPrep</strong><small>Kerala PSC Practice</small></div></div>
+    <button id="languageBtn" class="outline" type="button">മലയാളം</button>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow" id="eyebrow">LEARN • PRACTISE • IMPROVE</p>
+      <h1 id="heading">Prepare smarter for Kerala PSC.</h1>
+      <p id="intro">Practise one question at a time, understand the explanation and build confidence.</p>
+    </section>
+    <section class="panel">
+      <div class="panel-head">
+        <div><p class="eyebrow" id="practiceLabel">PRACTICE SESSION</p><h2 id="topicTitle">Indian Constitution</h2></div>
+        <span class="counter" id="counter">Question 1 / 5</span>
+      </div>
+      <div class="progress"><span id="progressBar"></span></div>
+      <p class="question" id="question"></p>
+      <div id="answers" class="answers"></div>
+      <div id="feedback" class="feedback" aria-live="polite"></div>
+      <div class="actions">
+        <button id="nextBtn" class="primary" type="button" disabled>Next question</button>
+        <button id="restartBtn" class="outline" type="button">Restart</button>
+      </div>
+    </section>
+    <section class="note">
+      <strong id="noteTitle">Learning note</strong>
+      <p id="noteText">These are sample practice questions for demonstration, not verified previous-year questions or official Kerala PSC answer keys.</p>
+    </section>
+  </main>
+  <footer>Community learning project • Open source under the MIT License</footer>
+  <script src="app.js"></script>
+</body>
+</html>
